@@ -1,0 +1,13 @@
+LOBO TUNE - afinador de voz VST3 (JUCE)
+
+Afinacao automatica por escala (Nota + Escala), knob Velocidade (100 = robo / T-Pain),
+Intensidade, Tom (-12 a +12 semitons: voz grossa/fina), Vibrato, Harmonia (terca, quinta, oitavas, acorde) e Mix.
+17 presets de estilo. Grafico mostra a voz original (cinza) e a corrigida (verde).
+
+COMO USAR: coloque no canal da voz (microfone ou vocal gravado) no FL Studio.
+Escolha a Nota e a Escala da musica. Para o efeito robo: Velocidade 100 + escala "Nota unica".
+OBS: o plugin funciona melhor com voz solo (uma voz por vez), sem muito reverb.
+
+COMO COMPILAR: crie um repositorio NOVO no GitHub (ex.: lobotune), suba estes arquivos
+e crie .github/workflows/build.yml (o conteudo esta neste zip). A aba Actions gera o LoboTune-VST3.
+Depois copie a pasta "Lobo Tune.vst3" para C:\Program Files\Common Files\VST3\
